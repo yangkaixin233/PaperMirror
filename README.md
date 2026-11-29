@@ -1,10 +1,10 @@
-# PaperMirror：写英文论文时，对照中文，看清公式
+# PaperMirror：英文论文写作的中文对照助手 · LaTeX & Markdown
 
 PaperMirror 是一个 VS Code / Cursor 插件。你在左边编辑英文 LaTeX 或 Markdown 文件，右边就能看到对应的中文和显示出来的公式。修改并保存后，右边的内容也会跟着刷新。
 
 ![PaperMirror 的 8 秒演示：英文旁边显示中文和公式，保存后保留改动标记，并展开修改前的中文与公式](media/quick-tour.gif)
 
-*演示使用固定译文，经过剪辑；实际翻译速度取决于所用模型和接口。*
+*实际翻译速度取决于所用模型和接口。*
 
 ## 看中文，更快看出哪里不对
 
@@ -47,9 +47,10 @@ PaperMirror 是一个 VS Code / Cursor 插件。你在左边编辑英文 LaTeX �
 ### 安装插件
 
 - VS Code：在扩展面板搜索 `PaperMirror`，或打开 [Marketplace 页面](https://marketplace.visualstudio.com/items?itemName=papermirror.papermirror-vscode)。
-- Cursor：从 [GitHub Releases](https://github.com/yangkaixin233/PaperMirror/releases) 下载 `.vsix`，运行 `Extensions: Install from VSIX...`，选择下载的文件。VS Code 也可以这样安装。
+- Cursor：在扩展面板搜索 `PaperMirror`，确认发布者为 `papermirror` 后安装；也可查看 [Open VSX 页面](https://open-vsx.org/extension/papermirror/papermirror-vscode)。若暂时搜不到，使用下面的 VSIX 安装方式。
+- 手动安装（VS Code / Cursor）：从 [GitHub Releases](https://github.com/yangkaixin233/PaperMirror/releases) 下载 `.vsix`，运行 `Extensions: Install from VSIX...`，选择下载的文件。
 
-本说明对应 1.0.0。商店和下载页可能更新不同步，安装时请查看版本号。
+本说明对应 1.0.1。商店和下载页可能更新不同步，安装时请查看版本号。
 
 ### 设置翻译接口
 
@@ -165,7 +166,7 @@ API key 可以在 [DeepSeek](https://platform.deepseek.com/api_keys)、[OpenAI](
 
 PaperMirror shows Chinese translations and rendered equations beside English LaTeX or Markdown in VS Code / Cursor. Use it while writing, reading source documents, or reviewing edits from a collaborator or AI. Saving refreshes the preview without changing your source file.
 
-The GIF above uses fixed translations and edited timing. Actual translation speed depends on your model and endpoint.
+Actual translation speed depends on your model and endpoint.
 
 ### How to use it
 
@@ -175,7 +176,11 @@ After installation, open a `.tex`, `.md` or `.markdown` file and run `PaperMirro
 
 ### First-time setup
 
-Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=papermirror.papermirror-vscode). In Cursor, download a `.vsix` from [GitHub Releases](https://github.com/yangkaixin233/PaperMirror/releases) and run `Extensions: Install from VSIX...`. This README describes 1.0.0; check the version available on each download page.
+- VS Code: install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=papermirror.papermirror-vscode).
+- Cursor: search for `PaperMirror` in the Extensions panel and check that the publisher is `papermirror`. See the [Open VSX listing](https://open-vsx.org/extension/papermirror/papermirror-vscode). If it does not appear in search yet, use the manual installation option below.
+- Manual installation (VS Code / Cursor): download a `.vsix` from [GitHub Releases](https://github.com/yangkaixin233/PaperMirror/releases) and run `Extensions: Install from VSIX...`.
+
+This README describes 1.0.1; check the version available on each download page.
 
 PaperMirror uses your own chat-model endpoint. Text to translate is sent to that endpoint, and cloud providers charge for usage. Local Ollama is also supported.
 

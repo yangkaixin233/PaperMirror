@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+- Clarify the English-paper writing use case in the store name, description and README heading.
+- Update the 20 search keywords, including Chinese terms for paper translation, bilingual comparison and English-paper writing.
+- Add the public Open VSX listing to the Chinese and English Cursor installation instructions, with VSIX installation retained as an alternative.
+- Shorten the demo caption. Runtime code and bundled resources are unchanged from 1.0.0.
+
 ## 1.0.0
 
 First stable release, bringing together the changes developed after 0.1.11.

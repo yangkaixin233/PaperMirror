@@ -7,7 +7,7 @@ It helps users keep writing English `.tex`, `.md`, or `.markdown` source while r
 ## Product Summary
 
 - Name: PaperMirror
-- Current public version: 1.0.0
+- Current public version: 1.0.1
 - Type: VS Code / Cursor extension
 - Main task: LaTeX / Markdown Chinese mirror preview for English academic writing
 - Target users: Chinese-speaking researchers, graduate students, PhD students, and academic writers
